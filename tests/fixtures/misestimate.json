@@ -1,0 +1,51 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Nested Loop",
+      "Join Type": "Inner",
+      "Startup Cost": 0.43,
+      "Total Cost": 412.55,
+      "Plan Rows": 10,
+      "Plan Width": 48,
+      "Actual Startup Time": 0.092,
+      "Actual Total Time": 1842.103,
+      "Actual Rows": 184523,
+      "Actual Loops": 1,
+      "Plans": [
+        {
+          "Node Type": "Seq Scan",
+          "Parent Relationship": "Outer",
+          "Relation Name": "orders",
+          "Alias": "o",
+          "Startup Cost": 0.00,
+          "Total Cost": 22.50,
+          "Plan Rows": 5,
+          "Plan Width": 24,
+          "Filter": "(status = 'pending'::text)",
+          "Actual Startup Time": 0.018,
+          "Actual Total Time": 4.521,
+          "Actual Rows": 5217,
+          "Actual Loops": 1
+        },
+        {
+          "Node Type": "Index Scan",
+          "Parent Relationship": "Inner",
+          "Index Name": "line_items_order_id_idx",
+          "Relation Name": "line_items",
+          "Alias": "l",
+          "Startup Cost": 0.43,
+          "Total Cost": 78.01,
+          "Plan Rows": 2,
+          "Plan Width": 24,
+          "Index Cond": "(order_id = o.id)",
+          "Actual Startup Time": 0.003,
+          "Actual Total Time": 0.342,
+          "Actual Rows": 35,
+          "Actual Loops": 5217
+        }
+      ]
+    },
+    "Planning Time": 0.412,
+    "Execution Time": 1843.215
+  }
+]
