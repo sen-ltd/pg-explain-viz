@@ -92,3 +92,10 @@ The 2× threshold matches what `pgMustard` and similar tools use as the "raise a
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/pg-explain-viz/
+- 📝 dev.to: https://dev.to/sendotltd/i-got-tired-of-pasting-explain-plans-into-web-tools-so-i-wrote-pg-explain-viz-5709
+<!-- /sen-publish:links -->
